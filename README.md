@@ -1,12 +1,8 @@
-# \# Campus Complaint Management System
 
-# 
+# Campus Complaint Management System
 
-# \## Hotfix
+## Hotfix
 
-# Fixed a documentation issue in the project README.
+Fixed a documentation issue in the project README.
 
-# 
-
-# Hotfix verification: documentation updated.
-
+Hotfix verification: documentation updated.
